@@ -25,10 +25,10 @@ const state = {
         "Retail Operations",
         "Sales Professional",
         "Sales & Marketing",
+        "IT Management",
+        "Data Analytics",
         "Human Resource Management",
-        "Management Information System",
-        "Aspiring Business Analyst",
-        "Future Entrepreneur",
+        "Degital Marketing",
         "Developer",
         "Digital Builder",
         "Problem Solver",
@@ -1986,11 +1986,11 @@ projectFilters.forEach(
 ========================================================= */
 
 const projectPages = {
-    univichar:
-        "projects/univichar.html",
+    computerwithai:
+        "projects/fundamental of computer.html",
 
-    powerbi:
-        "projects/powerbi-dashboard.html",
+    workarchive:
+        "projects/work-archive/index.html",
 
     sql:
         "projects/sql-analysis.html",

@@ -1,479 +1,1900 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="theme-color" content="#05070d">
+    <meta name="author" content="Siddharth Mishra">
+    <meta name="description" content="Siddharth Mishra - Personal Work Archive for IT, Management, Data Analytics, Sales and Marketing, Human Resources and Digital Marketing.">
 
-    <meta
-        name="description"
-        content="SQL Analysis — Siddharth Mishra project."
-    >
+    <title>Work Archive | Siddharth Mishra</title>
 
-    <title>SQL Analysis — Siddharth Mishra</title>
+    <!-- Existing portfolio fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link
-        rel="stylesheet"
-        href="../css/style.css"
-    >
+    <!-- Existing portfolio stylesheet -->
+    <link rel="stylesheet" href="../../css/style.css">
 
-    <link
-        rel="preconnect"
-        href="https://fonts.googleapis.com"
-    >
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
+    /* =====================================================
+       WORK ARCHIVE - SIDDHARTH MISHRA
+       Uses the existing portfolio design system
+    ===================================================== */
 
-html {
-    width: 100%;
-    min-height: 100%;
-}
-
-body {
-    width: 100%;
-    min-width: 0;
-    margin: 0;
-    padding: 0;
-}
-
-.project-detail-main {
-    width: min(1200px, 92%);
-    margin: 0 auto;
-    padding: 32px 0 80px;
-}
-
-.project-detail-grid {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.project-detail-card {
-    width: 100%;
-    min-width: 0;
-}
-
-.project-detail-code {
-    width: 100%;
-    max-width: 100%;
-}
-
-.project-detail-code pre {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-}
-
-@media (max-width: 768px) {
-
-    .project-detail-main {
-        width: 92%;
-        padding-top: 25px;
-        padding-bottom: 60px;
+    :root {
+        --wa-cyan: var(--cyan, #00eaff);
+        --wa-purple: var(--purple, #9b5cff);
+        --wa-green: var(--green, #47f6a0);
+        --wa-yellow: var(--yellow, #ffd166);
+        --wa-red: var(--red, #ff5370);
+        --wa-panel: rgba(7, 11, 20, .86);
+        --wa-border: rgba(0, 234, 255, .20);
     }
 
-    .project-detail-grid {
-        grid-template-columns: 1fr;
+    body {
+        min-height: 100vh;
+        background: #04060b;
     }
 
-}
-
-@media (max-width: 480px) {
-
-    .project-detail-main {
-        width: 94%;
-        padding-top: 20px;
+    .wa-main {
+        position: relative;
+        z-index: 2;
+        width: min(1240px, 92%);
+        margin: 0 auto;
+        padding: 125px 0 70px;
     }
 
-}
-
-</style>
-
-</head>
-
-<body class="project-detail-page">
-
-    <div class="city-background">
-
-        <div class="city-sky"></div>
-
-        <div class="moon-glow"></div>
-
-        <div class="cloud cloud-one"></div>
-        <div class="cloud cloud-two"></div>
-        <div class="cloud cloud-three"></div>
-
-        <div class="distant-city">
-            <span></span><span></span><span></span><span></span>
-            <span></span><span></span><span></span><span></span>
-            <span></span><span></span><span></span><span></span>
-            <span></span><span></span><span></span><span></span>
-            <span></span><span></span><span></span><span></span>
-        </div>
-
-        <div class="city-layer city-layer-back">
-
-            <div class="building b1"><i></i></div>
-            <div class="building b2"><i></i></div>
-            <div class="building b3"><i></i></div>
-            <div class="building b4"><i></i></div>
-            <div class="building b5"><i></i></div>
-            <div class="building b6"><i></i></div>
-            <div class="building b7"><i></i></div>
-            <div class="building b8"><i></i></div>
-            <div class="building b9"><i></i></div>
-            <div class="building b10"><i></i></div>
-
-        </div>
-
-        <div class="city-layer city-layer-front">
-
-            <div class="tower tower-a">
-                <div class="tower-light"></div>
-                <div class="tower-windows"></div>
-            </div>
-
-            <div class="tower tower-b">
-                <div class="tower-light"></div>
-                <div class="tower-windows"></div>
-            </div>
-
-            <div class="tower tower-c">
-                <div class="tower-light"></div>
-                <div class="tower-windows"></div>
-            </div>
-
-            <div class="tower tower-d">
-                <div class="tower-light"></div>
-                <div class="tower-windows"></div>
-            </div>
-
-        </div>
-
-        <div class="neon-sign sign-one">
-            <span>CODE</span>
-        </div>
-
-        <div class="neon-sign sign-two">
-            <span>DEV</span>
-        </div>
-
-        <div class="neon-sign sign-three">
-            <span>AI</span>
-        </div>
-
-        <div class="neon-sign sign-four">
-            <span>DATA</span>
-        </div>
-
-        <div class="hologram h-one">
-            <span>&lt;/&gt;</span>
-        </div>
-
-        <div class="hologram h-two">
-            <span>{ }</span>
-        </div>
-
-        <div class="hologram h-three">
-            <span>SQL</span>
-        </div>
-
-        <div class="rain"></div>
-
-        <div class="atmosphere"></div>
-
-        <div class="road">
-
-            <div class="road-glow"></div>
-
-            <div class="road-line line-one"></div>
-            <div class="road-line line-two"></div>
-            <div class="road-line line-three"></div>
-            <div class="road-line line-four"></div>
-
-        </div>
-
-        <div class="city-vignette"></div>
-
-    </div>
-
-
-    <header class="site-header">
-
-        <a
-            href="../index.html#projects"
-            class="brand"
-        >
-
-            <div class="brand-mark">
-                <b>S</b>
-            </div>
-
-            <div class="brand-text">
-
-                <strong>Siddharth</strong>
-
-                <small>
-                    Mishra.Portfolio
-                </small>
-
-            </div>
-
-        </a>
-
-        <div class="header-status">
-
-            <span class="status-dot"></span>
-
-            <span>
-                PROJECT
-            </span>
-
-        </div>
-
-    </header>
-
-
-    <main class="project-detail-main">
-
-        <a
-            href="../index.html#projects"
-            class="project-detail-back"
-        >
-            ← BACK TO PROJECTS
-        </a>
-
-
-        <span class="project-detail-label">
-            03 / DATA / SQL / ANALYSIS
-        </span>
-
-
-        <h1 class="project-detail-title">
-
-            SQL
-            <span>Analysis.</span>
-
-        </h1>
-
-
-        <p class="project-detail-intro">
-
-            A practical SQL analysis project focused on extracting
-            useful information from structured datasets using
-            filtering, joins, grouping and aggregation.
-
-        </p>
-
-
-        <div class="project-detail-status">
-            BUILT PROJECT
-        </div>
-
-
-        <div class="project-detail-grid">
-
-
-            <section class="project-detail-card">
-
-                <h2>
-                    Project Overview
-                </h2>
-
-                <p>
-                    This project focuses on using SQL as a practical
-                    tool for answering business and data-related
-                    questions.
-                </p>
-
-                <p style="margin-top:15px;">
-                    The analysis process starts with understanding the
-                    structure of the dataset and then building queries
-                    that extract meaningful information.
-                </p>
-
-            </section>
-
-
-            <section class="project-detail-card">
-
-                <h2>
-                    Technology Stack
-                </h2>
-
-                <div class="project-detail-stack">
-
-                    <span>SQL</span>
-                    <span>Queries</span>
-                    <span>Joins</span>
-                    <span>Aggregation</span>
-                    <span>Data Analysis</span>
-
-                </div>
-
-            </section>
-
-
-            <section class="project-detail-card">
-
-                <h2>
-                    Concepts Used
-                </h2>
-
-                <ul>
-
-                    <li>
-                        SELECT statements
-                    </li>
-
-                    <li>
-                        WHERE filtering
-                    </li>
-
-                    <li>
-                        ORDER BY sorting
-                    </li>
-
-                    <li>
-                        GROUP BY aggregation
-                    </li>
-
-                    <li>
-                        COUNT and SUM
-                    </li>
-
-                    <li>
-                        JOIN operations
-                    </li>
-
-                    <li>
-                        Business-oriented analysis
-                    </li>
-
-                </ul>
-
-            </section>
-
-
-            <section class="project-detail-card">
-
-                <h2>
-                    Query Example
-                </h2>
-
-                <div class="project-detail-code">
-
-                    <div class="project-detail-code-header">
-
-                        <span>
-                            analysis.sql
-                        </span>
-
-                        <span>
-                            ●
-                        </span>
-
-                    </div>
-
-                    <pre>SELECT
-    category,
-    COUNT(*) AS records,
-    SUM(value) AS total_value
-FROM dataset
-GROUP BY category
-ORDER BY total_value DESC;</pre>
-
-                </div>
-
-            </section>
-
-
-            <section class="project-detail-card">
-
-                <h2>
-                    Project Goal
-                </h2>
-
-                <p>
-                    The goal is to transform raw structured data into
-                    useful information that can support analysis,
-                    reporting and practical decision-making.
-                </p>
-
-            </section>
-
-
-            <section class="project-detail-card">
-
-                <h2>
-                    Project Type
-                </h2>
-
-                <p>
-                    SQL • Database • Data Analysis •
-                    Business Queries • Insights
-                </p>
-
-            </section>
-
-        </div>
-
-    </main>
-
-
-    <script>
-
-        const rain =
-            document.querySelector(".rain");
-
-        if (rain) {
-
-            for (
-                let i = 0;
-                i < 80;
-                i++
-            ) {
-
-                const drop =
-                    document.createElement("span");
-
-                drop.className =
-                    "raindrop";
-
-                drop.style.left =
-                    `${Math.random() * 100}%`;
-
-                drop.style.height =
-                    `${35 + Math.random() * 80}px`;
-
-                drop.style.opacity =
-                    `${0.15 + Math.random() * 0.55}`;
-
-                drop.style.animationDuration =
-                    `${0.65 + Math.random() * 1.15}s`;
-
-                drop.style.animationDelay =
-                    `${Math.random() * -3}s`;
-
-                rain.appendChild(drop);
-
-            }
-
+    .wa-hero {
+        position: relative;
+        padding: 35px;
+        margin-bottom: 28px;
+        overflow: hidden;
+        border: 1px solid var(--wa-border);
+        background: linear-gradient(
+            135deg,
+            rgba(7, 14, 27, .94),
+            rgba(12, 10, 29, .86)
+        );
+        box-shadow: 0 15px 55px rgba(0, 0, 0, .25);
+    }
+
+    .wa-hero::before {
+        content: "";
+        position: absolute;
+        width: 260px;
+        height: 260px;
+        right: -80px;
+        top: -130px;
+        border-radius: 50%;
+        background: rgba(0, 234, 255, .10);
+        filter: blur(45px);
+        pointer-events: none;
+    }
+
+    .wa-terminal {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        color: var(--wa-green);
+        font: 12px "JetBrains Mono", monospace;
+        letter-spacing: 1.4px;
+        margin-bottom: 15px;
+    }
+
+    .wa-terminal-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--wa-green);
+        box-shadow: 0 0 12px var(--wa-green);
+    }
+
+    .wa-hero h1 {
+        font-size: clamp(30px, 5vw, 48px);
+        line-height: 1.2;
+        margin-bottom: 13px;
+        font-weight: 800;
+        letter-spacing: -1.5px;
+    }
+
+    .wa-hero h1 span {
+        color: var(--wa-cyan);
+        text-shadow: 0 0 22px rgba(0, 234, 255, .22);
+    }
+
+    .wa-hero p {
+        max-width: 720px;
+        color: #a5b1c7;
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .wa-breadcrumb {
+        display: flex;
+        gap: 9px;
+        flex-wrap: wrap;
+        margin-top: 22px;
+        font: 11px "JetBrains Mono", monospace;
+        color: #8391a9;
+    }
+
+    .wa-breadcrumb a {
+        color: var(--wa-cyan);
+    }
+
+    /* Summary */
+
+    .wa-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        margin-bottom: 28px;
+    }
+
+    .wa-stat {
+        padding: 20px;
+        border: 1px solid rgba(255,255,255,.09);
+        background: rgba(7, 11, 20, .82);
+        backdrop-filter: blur(12px);
+        transition: .25s ease;
+    }
+
+    .wa-stat:hover {
+        border-color: var(--wa-cyan);
+        transform: translateY(-4px);
+    }
+
+    .wa-stat-label {
+        color: #8995aa;
+        font: 10px "JetBrains Mono", monospace;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    .wa-stat-number {
+        display: block;
+        margin-top: 8px;
+        color: var(--wa-cyan);
+        font: 700 30px "JetBrains Mono", monospace;
+    }
+
+    .wa-stat:nth-child(2) .wa-stat-number {
+        color: var(--wa-yellow);
+    }
+
+    .wa-stat:nth-child(3) .wa-stat-number {
+        color: var(--wa-green);
+    }
+
+    .wa-stat:nth-child(4) .wa-stat-number {
+        color: var(--wa-purple);
+    }
+
+    /* Section heading */
+
+    .wa-section-heading {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin: 34px 0 17px;
+    }
+
+    .wa-section-heading h2 {
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .wa-section-heading h2 span {
+        color: var(--wa-cyan);
+        font-family: "JetBrains Mono", monospace;
+    }
+
+    .wa-section-heading small {
+        color: #78859a;
+        font: 10px "JetBrains Mono", monospace;
+    }
+
+    /* Category cards */
+
+    .wa-categories {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .wa-category {
+        position: relative;
+        min-height: 150px;
+        padding: 20px;
+        overflow: hidden;
+        text-align: left;
+        color: #eef4ff;
+        border: 1px solid rgba(255,255,255,.10);
+        background: rgba(7, 11, 20, .86);
+        cursor: pointer;
+        transition: .25s ease;
+    }
+
+    .wa-category:hover,
+    .wa-category.active {
+        border-color: var(--wa-cyan);
+        background: rgba(0, 234, 255, .055);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0,234,255,.07);
+    }
+
+    .wa-category-icon {
+        display: block;
+        color: var(--wa-cyan);
+        font-size: 23px;
+        margin-bottom: 13px;
+    }
+
+    .wa-category:nth-child(2) .wa-category-icon,
+    .wa-category:nth-child(5) .wa-category-icon {
+        color: var(--wa-purple);
+    }
+
+    .wa-category:nth-child(3) .wa-category-icon,
+    .wa-category:nth-child(6) .wa-category-icon {
+        color: var(--wa-green);
+    }
+
+    .wa-category strong {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .wa-category small {
+        color: #8290a7;
+        font-size: 11px;
+    }
+
+    .wa-category-count {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        color: var(--wa-cyan);
+        font: 11px "JetBrains Mono", monospace;
+    }
+
+    /* Main panels */
+
+    .wa-panel {
+        padding: 25px;
+        border: 1px solid rgba(255,255,255,.10);
+        background: var(--wa-panel);
+        backdrop-filter: blur(14px);
+        margin-bottom: 22px;
+    }
+
+    .wa-panel-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .wa-panel-title h3 {
+        font-size: 16px;
+    }
+
+    .wa-panel-title h3 i {
+        color: var(--wa-cyan);
+        margin-right: 8px;
+    }
+
+    .wa-panel-title small {
+        color: #8290a7;
+        font: 10px "JetBrains Mono", monospace;
+    }
+
+    /* Form */
+
+    .wa-form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 17px;
+    }
+
+    .wa-field {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .wa-field.full {
+        grid-column: 1 / -1;
+    }
+
+    .wa-field label {
+        color: #a8b4c9;
+        font: 11px "JetBrains Mono", monospace;
+    }
+
+    .wa-field input,
+    .wa-field select,
+    .wa-field textarea,
+    .wa-filter input,
+    .wa-filter select {
+        width: 100%;
+        min-width: 0;
+        color: #eef4ff;
+        background: rgba(2, 6, 14, .92);
+        border: 1px solid rgba(255,255,255,.13);
+        border-radius: 0;
+        padding: 12px 13px;
+        outline: none;
+        font: 12px "Inter", sans-serif;
+        transition: .2s ease;
+    }
+
+    .wa-field input:focus,
+    .wa-field select:focus,
+    .wa-field textarea:focus,
+    .wa-filter input:focus,
+    .wa-filter select:focus {
+        border-color: var(--wa-cyan);
+        box-shadow: 0 0 0 2px rgba(0,234,255,.08);
+    }
+
+    .wa-field select option,
+    .wa-filter select option {
+        background: #080d18;
+        color: #fff;
+    }
+
+    .wa-field textarea {
+        resize: vertical;
+        min-height: 90px;
+    }
+
+    .wa-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .wa-btn {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        padding: 11px 17px;
+        border: 1px solid var(--wa-cyan);
+        background: rgba(0,234,255,.09);
+        color: var(--wa-cyan);
+        font: 600 11px "JetBrains Mono", monospace;
+        cursor: pointer;
+        transition: .2s ease;
+    }
+
+    .wa-btn:hover {
+        background: var(--wa-cyan);
+        color: #02060b;
+        box-shadow: 0 0 20px rgba(0,234,255,.18);
+    }
+
+    .wa-btn.secondary {
+        border-color: rgba(255,255,255,.2);
+        color: #c0cadd;
+        background: rgba(255,255,255,.035);
+    }
+
+    .wa-btn.secondary:hover {
+        border-color: var(--wa-purple);
+        color: #fff;
+        background: rgba(155,92,255,.15);
+    }
+
+    .wa-btn.danger {
+        border-color: rgba(255,83,112,.5);
+        color: var(--wa-red);
+        background: rgba(255,83,112,.07);
+    }
+
+    .wa-btn.danger:hover {
+        background: var(--wa-red);
+        color: #fff;
+    }
+
+    .wa-btn:disabled {
+        opacity: .5;
+        cursor: not-allowed;
+    }
+
+    /* Filters */
+
+    .wa-filters {
+        display: grid;
+        grid-template-columns: 1fr 190px 170px;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .wa-filter {
+        min-width: 0;
+    }
+
+    .wa-filter input,
+    .wa-filter select {
+        height: 43px;
+    }
+
+    /* Records */
+
+    .wa-records {
+        display: grid;
+        gap: 13px;
+    }
+
+    .wa-record {
+        padding: 18px;
+        border: 1px solid rgba(255,255,255,.10);
+        background: rgba(3, 7, 15, .72);
+        transition: .2s ease;
+    }
+
+    .wa-record:hover {
+        border-color: rgba(0,234,255,.42);
+        transform: translateY(-2px);
+    }
+
+    .wa-record-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .wa-record h4 {
+        font-size: 15px;
+        margin-bottom: 7px;
+        overflow-wrap: anywhere;
+    }
+
+    .wa-record-category {
+        color: var(--wa-cyan);
+        font: 10px "JetBrains Mono", monospace;
+        letter-spacing: .4px;
+    }
+
+    .wa-record-description {
+        color: #9ba8bd;
+        font-size: 12px;
+        line-height: 1.8;
+        margin: 13px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .wa-record-meta {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        color: #78869d;
+        font: 10px "JetBrains Mono", monospace;
+    }
+
+    .wa-status {
+        display: inline-flex;
+        align-items: center;
+        padding: 5px 9px;
+        border: 1px solid rgba(255,255,255,.12);
+        font: 10px "JetBrains Mono", monospace;
+    }
+
+    .wa-status.completed {
+        color: var(--wa-green);
+        border-color: rgba(71,246,160,.35);
+        background: rgba(71,246,160,.07);
+    }
+
+    .wa-status.in-progress {
+        color: var(--wa-yellow);
+        border-color: rgba(255,209,102,.35);
+        background: rgba(255,209,102,.07);
+    }
+
+    .wa-status.planned {
+        color: var(--wa-cyan);
+        border-color: rgba(0,234,255,.3);
+    }
+
+    .wa-status.on-hold {
+        color: var(--wa-red);
+        border-color: rgba(255,83,112,.3);
+    }
+
+    .wa-record-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 15px;
+    }
+
+    .wa-mini-btn {
+        padding: 7px 11px;
+        border: 1px solid rgba(255,255,255,.16);
+        background: transparent;
+        color: #bdc9dc;
+        font: 10px "JetBrains Mono", monospace;
+        cursor: pointer;
+    }
+
+    .wa-mini-btn:hover {
+        border-color: var(--wa-cyan);
+        color: var(--wa-cyan);
+    }
+
+    .wa-mini-btn.delete:hover {
+        border-color: var(--wa-red);
+        color: var(--wa-red);
+    }
+
+    .wa-record-link {
+        color: var(--wa-cyan);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    .wa-empty {
+        padding: 42px 15px;
+        text-align: center;
+        border: 1px dashed rgba(0,234,255,.2);
+        color: #8794aa;
+    }
+
+    .wa-empty i {
+        display: block;
+        font-size: 30px;
+        color: var(--wa-cyan);
+        margin-bottom: 13px;
+    }
+
+    .wa-empty strong {
+        display: block;
+        color: #dce6f7;
+        margin-bottom: 5px;
+    }
+
+    /* Footer */
+
+    .wa-footer {
+        padding: 20px;
+        text-align: center;
+        color: #78869b;
+        border-top: 1px solid rgba(255,255,255,.08);
+        font: 10px "JetBrains Mono", monospace;
+    }
+
+    .wa-footer span {
+        color: var(--wa-cyan);
+    }
+
+    .wa-notice {
+        margin-top: 13px;
+        padding: 12px 14px;
+        color: #a9b8ce;
+        border-left: 2px solid var(--wa-cyan);
+        background: rgba(0,234,255,.045);
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .wa-toast {
+        position: fixed;
+        z-index: 99999;
+        bottom: 25px;
+        left: 50%;
+        transform: translate(-50%, 20px);
+        opacity: 0;
+        visibility: hidden;
+        max-width: calc(100% - 30px);
+        padding: 12px 18px;
+        color: #061018;
+        background: var(--wa-green);
+        font: 600 11px "JetBrains Mono", monospace;
+        transition: .25s ease;
+        text-align: center;
+    }
+
+    .wa-toast.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, 0);
+    }
+
+    /* Responsive */
+
+    @media(max-width: 850px) {
+        .wa-stats {
+            grid-template-columns: repeat(2, 1fr);
         }
 
-    </script>
+        .wa-categories {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .wa-filters {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .wa-filter:first-child {
+            grid-column: 1 / -1;
+        }
+    }
+
+    @media(max-width: 600px) {
+        .wa-main {
+            width: 92%;
+            padding-top: 105px;
+        }
+
+        .wa-hero {
+            padding: 23px 18px;
+        }
+
+        .wa-hero h1 {
+            font-size: 30px;
+        }
+
+        .wa-stats {
+            gap: 9px;
+        }
+
+        .wa-stat {
+            padding: 15px;
+        }
+
+        .wa-stat-number {
+            font-size: 25px;
+        }
+
+        .wa-categories {
+            gap: 9px;
+        }
+
+        .wa-category {
+            min-height: 140px;
+            padding: 14px;
+        }
+
+        .wa-category strong {
+            font-size: 12px;
+        }
+
+        .wa-category small {
+            font-size: 10px;
+        }
+
+        .wa-panel {
+            padding: 17px 13px;
+        }
+
+        .wa-form-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .wa-field.full {
+            grid-column: auto;
+        }
+
+        .wa-filters {
+            grid-template-columns: 1fr;
+        }
+
+        .wa-filter:first-child {
+            grid-column: auto;
+        }
+
+        .wa-record {
+            padding: 14px;
+        }
+
+        .wa-actions .wa-btn {
+            flex: 1 1 100%;
+        }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+        .wa-main *,
+        .wa-main *::before,
+        .wa-main *::after {
+            animation-duration: .01ms !important;
+            transition-duration: .01ms !important;
+        }
+    }
+    </style>
+</head>
+
+<body>
+
+<!-- =====================================================
+     PORTFOLIO CITY BACKGROUND
+===================================================== -->
+
+<div class="city-background" id="cityBackground" aria-hidden="true">
+    <div class="city-sky"></div>
+    <div class="moon-glow"></div>
+
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="cloud cloud-three"></div>
+
+    <div class="distant-city">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="city-layer city-layer-back">
+        <div class="building b1"><i></i></div>
+        <div class="building b2"><i></i></div>
+        <div class="building b3"><i></i></div>
+        <div class="building b4"><i></i></div>
+        <div class="building b5"><i></i></div>
+        <div class="building b6"><i></i></div>
+        <div class="building b7"><i></i></div>
+        <div class="building b8"><i></i></div>
+        <div class="building b9"><i></i></div>
+        <div class="building b10"><i></i></div>
+    </div>
+
+    <div class="city-layer city-layer-front">
+        <div class="tower tower-a">
+            <div class="tower-light"></div>
+            <div class="tower-windows"></div>
+        </div>
+        <div class="tower tower-b">
+            <div class="tower-light"></div>
+            <div class="tower-windows"></div>
+        </div>
+        <div class="tower tower-c">
+            <div class="tower-light"></div>
+            <div class="tower-windows"></div>
+        </div>
+        <div class="tower tower-d">
+            <div class="tower-light"></div>
+            <div class="tower-windows"></div>
+        </div>
+    </div>
+
+    <div class="neon-sign sign-one"><span>Marketing</span></div>
+    <div class="neon-sign sign-two"><span>Management</span></div>
+    <div class="neon-sign sign-three"><span>MIS</span></div>
+    <div class="neon-sign sign-four"><span>Business Analyst</span></div>
+
+    <div class="hologram h-one"><span>&lt;AI/&gt;</span></div>
+    <div class="hologram h-two"><span>{DATA }</span></div>
+    <div class="hologram h-three"><span>SQL</span></div>
+
+    <div class="rain" id="rain"></div>
+    <div class="atmosphere"></div>
+
+    <div class="road">
+        <div class="road-glow"></div>
+        <div class="road-line line-one"></div>
+        <div class="road-line line-two"></div>
+        <div class="road-line line-three"></div>
+        <div class="road-line line-four"></div>
+
+        <div class="vehicle vehicle-one"><span></span></div>
+        <div class="vehicle vehicle-two"><span></span></div>
+        <div class="vehicle vehicle-three"><span></span></div>
+        <div class="vehicle vehicle-four"><span></span></div>
+    </div>
+
+    <div class="city-vignette"></div>
+</div>
+
+<!-- =====================================================
+     HEADER - PORTFOLIO NAVIGATION
+===================================================== -->
+
+<header class="site-header" id="siteHeader">
+
+    <a href="../../index.html#home" class="brand" aria-label="Siddharth home">
+        <div class="brand-mark">
+            <img src="../../assets/profile.jpg" alt="Siddharth Mishra">
+        </div>
+
+        <div class="brand-text">
+            <strong>Siddharth</strong>
+            <small>Mishra.Portfolio</small>
+        </div>
+    </a>
+
+    <button
+        class="mobile-menu-button"
+        id="mobileMenuButton"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        type="button"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="../../index.html#home" class="nav-link">Home</a>
+        <a href="../../index.html#about" class="nav-link">About</a>
+        <a href="../../index.html#skills" class="nav-link">Skills</a>
+        <a href="../../index.html#journey" class="nav-link">Journey</a>
+        <a href="../../index.html#projects" class="nav-link">Projects</a>
+        <a href="../../index.html#certificates" class="nav-link">Certificates</a>
+        <a href="../../index.html#resume" class="nav-link">Resume</a>
+        <a href="../../index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-status">
+        <span class="status-dot"></span>
+        <span>ONLINE</span>
+    </div>
+
+</header>
+
+<!-- =====================================================
+     MAIN WORK ARCHIVE
+===================================================== -->
+
+<main class="wa-main">
+
+    <!-- Hero -->
+
+    <section class="wa-hero">
+
+        <div class="wa-terminal">
+            <span class="wa-terminal-dot"></span>
+            PERSONAL WORK DATABASE
+        </div>
+
+        <h1>My <span>Work Archive.</span></h1>
+
+        <p>
+            A personal workspace to organize, track and manage my
+            learning activities, professional tasks, projects,
+            internships and practical experience across different
+            domains of Management and Technology.
+        </p>
+
+        <div class="wa-breadcrumb">
+            <a href="../../index.html">PORTFOLIO</a>
+            <span>/</span>
+            <span>WORK ARCHIVE</span>
+            <span>/</span>
+            <span>PERSONAL DATABASE</span>
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="wa-stats" aria-label="Work statistics">
+
+        <div class="wa-stat">
+            <span class="wa-stat-label">Total Records</span>
+            <strong class="wa-stat-number" id="totalCount">0</strong>
+        </div>
+
+        <div class="wa-stat">
+            <span class="wa-stat-label">In Progress</span>
+            <strong class="wa-stat-number" id="progressCount">0</strong>
+        </div>
+
+        <div class="wa-stat">
+            <span class="wa-stat-label">Completed</span>
+            <strong class="wa-stat-number" id="completedCount">0</strong>
+        </div>
+
+        <div class="wa-stat">
+            <span class="wa-stat-label">Categories</span>
+            <strong class="wa-stat-number">06</strong>
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <div class="wa-section-heading">
+        <h2><span>01.</span> Work Categories</h2>
+        <small>SELECT A DOMAIN TO FILTER RECORDS</small>
+    </div>
+
+    <section class="wa-categories" id="categoryCards">
+
+        <button class="wa-category active" type="button" data-category="all">
+            <span class="wa-category-count" id="count-all">0</span>
+            <i class="fa-solid fa-laptop-code wa-category-icon"></i>
+            <strong>IT & O Level</strong>
+            <small>Computer Applications, IT and Technology</small>
+        </button>
+
+        <button class="wa-category" type="button" data-category="management">
+            <span class="wa-category-count" id="count-management">0</span>
+            <i class="fa-solid fa-briefcase wa-category-icon"></i>
+            <strong>Management & BBA</strong>
+            <small>Management studies and business concepts</small>
+        </button>
+
+        <button class="wa-category" type="button" data-category="analytics">
+            <span class="wa-category-count" id="count-analytics">0</span>
+            <i class="fa-solid fa-chart-line wa-category-icon"></i>
+            <strong>Data Analytics</strong>
+            <small>Excel, SQL, Power BI and data projects</small>
+        </button>
+
+        <button class="wa-category" type="button" data-category="sales">
+            <span class="wa-category-count" id="count-sales">0</span>
+            <i class="fa-solid fa-handshake wa-category-icon"></i>
+            <strong>Sales & Marketing</strong>
+            <small>Sales activities and customer handling</small>
+        </button>
+
+        <button class="wa-category" type="button" data-category="hr">
+            <span class="wa-category-count" id="count-hr">0</span>
+            <i class="fa-solid fa-users wa-category-icon"></i>
+            <strong>Human Resources</strong>
+            <small>HRM, recruitment and HR internship tasks</small>
+        </button>
+
+        <button class="wa-category" type="button" data-category="digital">
+            <span class="wa-category-count" id="count-digital">0</span>
+            <i class="fa-solid fa-bullhorn wa-category-icon"></i>
+            <strong>Digital Marketing</strong>
+            <small>Digital campaigns, SEO and social media</small>
+        </button>
+
+    </section>
+
+    <!-- Add Record -->
+
+    <div class="wa-section-heading">
+        <h2><span>02.</span> Manage Your Work</h2>
+        <small>CREATE / UPDATE / ORGANIZE</small>
+    </div>
+
+    <section class="wa-panel">
+
+        <div class="wa-panel-title">
+            <h3>
+                <i class="fa-solid fa-terminal"></i>
+                <span id="formHeading">Add New Work Record</span>
+            </h3>
+            <small>INPUT YOUR WORK DETAILS</small>
+        </div>
+
+        <form id="workForm">
+
+            <input type="hidden" id="recordId">
+
+            <div class="wa-form-grid">
+
+                <div class="wa-field">
+                    <label for="workTitle">WORK / TASK TITLE *</label>
+                    <input
+                        type="text"
+                        id="workTitle"
+                        placeholder="e.g. HRM Internship - Task 1"
+                        maxlength="120"
+                        required
+                    >
+                </div>
+
+                <div class="wa-field">
+                    <label for="workCategory">SELECT CATEGORY *</label>
+                    <select id="workCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="it">IT & O Level</option>
+                        <option value="management">Management & BBA</option>
+                        <option value="analytics">Data Analytics</option>
+                        <option value="sales">Sales & Marketing</option>
+                        <option value="hr">Human Resources</option>
+                        <option value="digital">Digital Marketing</option>
+                    </select>
+                </div>
+
+                <div class="wa-field">
+                    <label for="workType">WORK TYPE</label>
+                    <select id="workType">
+                        <option value="Learning">Learning</option>
+                        <option value="Assignment">Assignment</option>
+                        <option value="Internship">Internship</option>
+                        <option value="Project">Project</option>
+                        <option value="Training">Training</option>
+                        <option value="Professional Work">Professional Work</option>
+                        <option value="Research">Research</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="wa-field">
+                    <label for="workStatus">CURRENT STATUS *</label>
+                    <select id="workStatus" required>
+                        <option value="Planned">Planned</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                        <option value="On Hold">On Hold</option>
+                    </select>
+                </div>
+
+                <div class="wa-field">
+                    <label for="workDate">WORK DATE</label>
+                    <input type="date" id="workDate">
+                </div>
+
+                <div class="wa-field">
+                    <label for="workOrganization">COMPANY / INSTITUTE</label>
+                    <input
+                        type="text"
+                        id="workOrganization"
+                        placeholder="e.g. Horizon TechX"
+                        maxlength="120"
+                    >
+                </div>
+
+                <div class="wa-field full">
+                    <label for="workDescription">DESCRIPTION / WHAT DID YOU DO?</label>
+                    <textarea
+                        id="workDescription"
+                        placeholder="Write the work details, learning outcomes, responsibilities or task information..."
+                        maxlength="3000"
+                    ></textarea>
+                </div>
+
+                <div class="wa-field full">
+                    <label for="workLink">PROJECT / DOCUMENT / SUBMISSION LINK</label>
+                    <input
+                        type="url"
+                        id="workLink"
+                        placeholder="https://example.com"
+                        maxlength="500"
+                    >
+                </div>
+
+                <div class="wa-field full">
+                    <label for="workNotes">PERSONAL NOTES / NEXT STEPS</label>
+                    <textarea
+                        id="workNotes"
+                        placeholder="What is pending? What did you learn? What should you do next?"
+                        maxlength="2000"
+                    ></textarea>
+                </div>
+
+            </div>
+
+            <div class="wa-actions">
+
+                <button class="wa-btn" type="submit" id="saveButton">
+                    <i class="fa-solid fa-plus"></i>
+                    SAVE WORK RECORD
+                </button>
+
+                <button class="wa-btn secondary" type="button" id="resetButton">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    RESET FORM
+                </button>
+
+            </div>
+
+        </form>
+
+        <div class="wa-notice">
+            <i class="fa-solid fa-circle-info"></i>
+            Your records are saved in this browser on this device.
+            Export your data regularly to keep a backup.
+        </div>
+
+    </section>
+
+    <!-- Records list -->
+
+    <div class="wa-section-heading">
+        <h2><span>03.</span> My Work Records</h2>
+        <small id="recordSummary">0 RECORDS FOUND</small>
+    </div>
+
+    <section class="wa-panel">
+
+        <div class="wa-panel-title">
+            <h3>
+                <i class="fa-solid fa-database"></i>
+                Work Database
+            </h3>
+            <small>SEARCH AND FILTER YOUR ACTIVITIES</small>
+        </div>
+
+        <div class="wa-filters">
+
+            <div class="wa-filter">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search title, company or description..."
+                    aria-label="Search work records"
+                >
+            </div>
+
+            <div class="wa-filter">
+                <select id="statusFilter" aria-label="Filter by status">
+                    <option value="all">All Statuses</option>
+                    <option value="Planned">Planned</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                    <option value="On Hold">On Hold</option>
+                </select>
+            </div>
+
+            <div class="wa-filter">
+                <select id="sortFilter" aria-label="Sort records">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="title">Title A-Z</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="wa-records" id="recordsContainer">
+
+            <div class="wa-empty">
+                <i class="fa-solid fa-folder-open"></i>
+                <strong>No records available</strong>
+                Add your first work record using the form above.
+            </div>
+
+        </div>
+
+        <div class="wa-actions">
+
+            <button class="wa-btn" type="button" id="exportButton">
+                <i class="fa-solid fa-file-export"></i>
+                EXPORT BACKUP
+            </button>
+
+            <button class="wa-btn secondary" type="button" id="importButton">
+                <i class="fa-solid fa-file-import"></i>
+                IMPORT BACKUP
+            </button>
+
+            <button class="wa-btn danger" type="button" id="clearButton">
+                <i class="fa-solid fa-trash"></i>
+                CLEAR ALL RECORDS
+            </button>
+
+            <input
+                type="file"
+                id="importFile"
+                accept=".json,application/json"
+                hidden
+            >
+
+        </div>
+
+        <div class="wa-notice">
+            <strong>Backup information:</strong>
+            Export Backup downloads your saved records as a JSON file.
+            Import Backup restores records from a previously exported file.
+            Importing replaces the current records in this browser.
+        </div>
+
+    </section>
+
+    <footer class="wa-footer">
+        <p>
+            <span>©</span> <span id="currentYear"></span>
+            SIDDHARTH MISHRA
+        </p>
+        <p>MANAGEMENT <span>+</span> TECHNOLOGY | PERSONAL WORK ARCHIVE</p>
+        <p style="margin-top:8px;">
+            <a href="../../index.html" style="color:var(--wa-cyan);">
+                ← BACK TO MAIN PORTFOLIO
+            </a>
+        </p>
+    </footer>
+
+</main>
+
+<div class="wa-toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+(() => {
+    "use strict";
+
+    /* -----------------------------------------
+       STORAGE
+    ----------------------------------------- */
+
+    const STORAGE_KEY = "siddharth_work_archive_v1";
+
+    const categories = {
+        it: "IT & O Level",
+        management: "Management & BBA",
+        analytics: "Data Analytics",
+        sales: "Sales & Marketing",
+        hr: "Human Resources",
+        digital: "Digital Marketing"
+    };
+
+    const elements = {
+        form: document.getElementById("workForm"),
+        id: document.getElementById("recordId"),
+        title: document.getElementById("workTitle"),
+        category: document.getElementById("workCategory"),
+        type: document.getElementById("workType"),
+        status: document.getElementById("workStatus"),
+        date: document.getElementById("workDate"),
+        organization: document.getElementById("workOrganization"),
+        description: document.getElementById("workDescription"),
+        link: document.getElementById("workLink"),
+        notes: document.getElementById("workNotes"),
+        heading: document.getElementById("formHeading"),
+        save: document.getElementById("saveButton"),
+        reset: document.getElementById("resetButton"),
+        records: document.getElementById("recordsContainer"),
+        search: document.getElementById("searchInput"),
+        statusFilter: document.getElementById("statusFilter"),
+        sort: document.getElementById("sortFilter"),
+        toast: document.getElementById("toast")
+    };
+
+    let records = loadRecords();
+    let selectedCategory = "all";
+    let toastTimer;
+
+    /* -----------------------------------------
+       HELPERS
+    ----------------------------------------- */
+
+    function makeId() {
+        if (window.crypto && typeof window.crypto.randomUUID === "function") {
+            return window.crypto.randomUUID();
+        }
+
+        return "record-" + Date.now() + "-" +
+            Math.random().toString(36).slice(2);
+    }
+
+    function loadRecords() {
+        try {
+            const saved = localStorage.getItem(STORAGE_KEY);
+
+            if (!saved) return [];
+
+            const parsed = JSON.parse(saved);
+
+            if (!Array.isArray(parsed)) return [];
+
+            return parsed.filter(item =>
+                item &&
+                typeof item === "object" &&
+                typeof item.id === "string" &&
+                typeof item.title === "string" &&
+                Object.prototype.hasOwnProperty.call(categories, item.category) &&
+                ["Planned", "In Progress", "Completed", "On Hold"].includes(item.status)
+            );
+
+        } catch (error) {
+            console.error("Unable to load work archive:", error);
+            return [];
+        }
+    }
+
+    function saveRecords() {
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
+            return true;
+        } catch (error) {
+            console.error("Unable to save work archive:", error);
+            showToast("Storage error. Export your backup or free browser space.");
+            return false;
+        }
+    }
+
+    function showToast(message) {
+        elements.toast.textContent = message;
+        elements.toast.classList.add("show");
+
+        clearTimeout(toastTimer);
+
+        toastTimer = setTimeout(() => {
+            elements.toast.classList.remove("show");
+        }, 2600);
+    }
+
+    function escapeText(value) {
+        return String(value ?? "");
+    }
+
+    function safeLink(value) {
+        try {
+            const url = new URL(value);
+
+            if (url.protocol === "http:" || url.protocol === "https:") {
+                return url.href;
+            }
+        } catch (error) {
+            return "";
+        }
+
+        return "";
+    }
+
+    function formatDate(value) {
+        if (!value) return "Date not specified";
+
+        const date = new Date(value + "T00:00:00");
+
+        if (Number.isNaN(date.getTime())) return "Date not specified";
+
+        return date.toLocaleDateString("en-IN", {
+            day: "2-digit",
+            month: "short",
+            year: "numeric"
+        });
+    }
+
+    /* -----------------------------------------
+       FORM RESET
+    ----------------------------------------- */
+
+    function resetForm() {
+        elements.form.reset();
+        elements.id.value = "";
+        elements.heading.textContent = "Add New Work Record";
+
+        elements.save.innerHTML =
+            '<i class="fa-solid fa-plus"></i> SAVE WORK RECORD';
+
+        elements.reset.innerHTML =
+            '<i class="fa-solid fa-rotate-left"></i> RESET FORM';
+    }
+
+    elements.reset.addEventListener("click", resetForm);
+
+    /* -----------------------------------------
+       ADD / UPDATE RECORD
+    ----------------------------------------- */
+
+    elements.form.addEventListener("submit", event => {
+        event.preventDefault();
+
+        const title = elements.title.value.trim();
+        const category = elements.category.value;
+        const status = elements.status.value;
+
+        if (!title || !Object.prototype.hasOwnProperty.call(categories, category)) {
+            showToast("Please enter a title and select a category.");
+            return;
+        }
+
+        const link = elements.link.value.trim();
+
+        if (link && !safeLink(link)) {
+            showToast("Please enter a valid HTTP or HTTPS link.");
+            elements.link.focus();
+            return;
+        }
+
+        const existingId = elements.id.value;
+
+        const record = {
+            id: existingId || makeId(),
+            title,
+            category,
+            type: elements.type.value,
+            status,
+            date: elements.date.value,
+            organization: elements.organization.value.trim(),
+            description: elements.description.value.trim(),
+            link,
+            notes: elements.notes.value.trim(),
+            updatedAt: new Date().toISOString()
+        };
+
+        if (existingId) {
+            const index = records.findIndex(item => item.id === existingId);
+
+            if (index === -1) {
+                showToast("Record not found. Please try again.");
+                resetForm();
+                return;
+            }
+
+            records[index] = {
+                ...records[index],
+                ...record
+            };
+
+            if (!saveRecords()) return;
+
+            showToast("Work record updated successfully.");
+
+        } else {
+            record.createdAt = new Date().toISOString();
+            records.unshift(record);
+
+            if (!saveRecords()) {
+                records.shift();
+                return;
+            }
+
+            showToast("New work record saved successfully.");
+        }
+
+        resetForm();
+        render();
+    });
+
+    /* -----------------------------------------
+       EDIT RECORD
+    ----------------------------------------- */
+
+    function editRecord(id) {
+        const record = records.find(item => item.id === id);
+
+        if (!record) {
+            showToast("Record not found.");
+            return;
+        }
+
+        elements.id.value = record.id;
+        elements.title.value = record.title;
+        elements.category.value = record.category;
+        elements.type.value = record.type || "Other";
+        elements.status.value = record.status;
+        elements.date.value = record.date || "";
+        elements.organization.value = record.organization || "";
+        elements.description.value = record.description || "";
+        elements.link.value = record.link || "";
+        elements.notes.value = record.notes || "";
+
+        elements.heading.textContent = "Update Work Record";
+
+        elements.save.innerHTML =
+            '<i class="fa-solid fa-floppy-disk"></i> UPDATE RECORD';
+
+        window.scrollTo({
+            top: elements.form.getBoundingClientRect().top +
+                window.scrollY - 100,
+            behavior: "smooth"
+        });
+
+        elements.title.focus();
+    }
+
+    /* -----------------------------------------
+       DELETE RECORD
+    ----------------------------------------- */
+
+    function deleteRecord(id) {
+        const record = records.find(item => item.id === id);
+
+        if (!record) return;
+
+        const confirmed = window.confirm(
+            'Delete "' + record.title + '" permanently?'
+        );
+
+        if (!confirmed) return;
+
+        const previous = records;
+        records = records.filter(item => item.id !== id);
+
+        if (!saveRecords()) {
+            records = previous;
+            return;
+        }
+
+        if (elements.id.value === id) resetForm();
+
+        render();
+        showToast("Record deleted.");
+    }
+
+    /* -----------------------------------------
+       RENDER RECORDS
+    ----------------------------------------- */
+
+    function createElement(tag, className, text) {
+        const node = document.createElement(tag);
+
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+
+        return node;
+    }
+
+    function renderRecords() {
+        const query = elements.search.value.trim().toLowerCase();
+        const status = elements.statusFilter.value;
+        const sort = elements.sort.value;
+
+        let filtered = records.filter(record => {
+            const matchesCategory =
+                selectedCategory === "all" ||
+                record.category === selectedCategory;
+
+            const searchable = [
+                record.title,
+                record.organization,
+                record.description,
+                record.notes,
+                record.type,
+                categories[record.category]
+            ].join(" ").toLowerCase();
+
+            const matchesSearch = searchable.includes(query);
+            const matchesStatus =
+                status === "all" || record.status === status;
+
+            return matchesCategory && matchesSearch && matchesStatus;
+        });
+
+        if (sort === "newest") {
+            filtered.sort((a, b) =>
+                (b.date || b.createdAt || "").localeCompare(
+                    a.date || a.createdAt || ""
+                )
+            );
+        } else if (sort === "oldest") {
+            filtered.sort((a, b) =>
+                (a.date || a.createdAt || "").localeCompare(
+                    b.date || b.createdAt || ""
+                )
+            );
+        } else if (sort === "title") {
+            filtered.sort((a, b) =>
+                a.title.localeCompare(b.title)
+            );
+        }
+
+        elements.records.replaceChildren();
+
+        document.getElementById("recordSummary").textContent =
+            filtered.length + " RECORDS FOUND";
+
+        if (filtered.length === 0) {
+            const empty = createElement("div", "wa-empty");
+
+            const icon = createElement("i", "fa-solid fa-folder-open");
+            const title = createElement("strong", "", "No matching records");
+            const message = createElement(
+                "p",
+                "",
+                records.length === 0
+                    ? "Add your first work record using the form above."
+                    : "Try changing your search or filters."
+            );
+
+            empty.append(icon, title, message);
+            elements.records.append(empty);
+            return;
+        }
+
+        filtered.forEach(record => {
+            const card = createElement("article", "wa-record");
+
+            const top = createElement("div", "wa-record-top");
+            const info = createElement("div", "");
+            const title = createElement("h4", "", record.title);
+
+            const category = createElement(
+                "div",
+                "wa-record-category",
+                categories[record.category] + " / " + (record.type || "Other")
+            );
+
+            info.append(title, category);
+
+            const statusClass = record.status
+                .toLowerCase()
+                .replace(/\s+/g, "-");
+
+            const badge = createElement(
+                "span",
+                "wa-status " + statusClass,
+                record.status
+            );
+
+            top.append(info, badge);
+
+            const description = createElement(
+                "p",
+                "wa-record-description",
+                record.description || "No description added."
+            );
+
+            const meta = createElement("div", "wa-record-meta");
+
+            meta.append(
+                createElement("span", "", "DATE: " + formatDate(record.date)),
+                createElement(
+                    "span",
+                    "",
+                    "ORGANIZATION: " + (record.organization || "Not specified")
+                )
+            );
+
+            if (record.link && safeLink(record.link)) {
+                const link = document.createElement("a");
+                link.className = "wa-record-link";
+                link.href = safeLink(record.link);
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = "OPEN LINK";
+                meta.append(link);
+            }
+
+            card.append(top, description, meta);
+
+            if (record.notes) {
+                const notes = createElement(
+                    "p",
+                    "wa-record-description",
+                    "NOTES: " + record.notes
+                );
+                card.append(notes);
+            }
+
+            const actions = createElement("div", "wa-record-actions");
+
+            const edit = createElement("button", "wa-mini-btn", "EDIT");
+            edit.type = "button";
+            edit.addEventListener("click", () => editRecord(record.id));
+
+            const remove = createElement(
+                "button",
+                "wa-mini-btn delete",
+                "DELETE"
+            );
+            remove.type = "button";
+            remove.addEventListener("click", () => deleteRecord(record.id));
+
+            actions.append(edit, remove);
+            card.append(actions);
+
+            elements.records.append(card);
+        });
+    }
+
+    /* -----------------------------------------
+       STATISTICS AND CATEGORY COUNTS
+    ----------------------------------------- */
+
+    function renderStats() {
+        document.getElementById("totalCount").textContent = records.length;
+
+        document.getElementById("progressCount").textContent =
+            records.filter(item => item.status === "In Progress").length;
+
+        document.getElementById("completedCount").textContent =
+            records.filter(item => item.status === "Completed").length;
+
+        document.getElementById("count-all").textContent = records.length;
+
+        Object.keys(categories).forEach(category => {
+            const count = records.filter(
+                item => item.category === category
+            ).length;
+
+            document.getElementById("count-" + category).textContent = count;
+        });
+    }
+
+    /* -----------------------------------------
+       CATEGORY FILTER
+    ----------------------------------------- */
+
+    document.querySelectorAll(".wa-category").forEach(button => {
+        button.addEventListener("click", () => {
+            selectedCategory = button.dataset.category;
+
+            document.querySelectorAll(".wa-category").forEach(card => {
+                card.classList.toggle("active", card === button);
+            });
+
+            renderRecords();
+        });
+    });
+
+    /* -----------------------------------------
+       SEARCH / FILTER / SORT
+    ----------------------------------------- */
+
+    elements.search.addEventListener("input", renderRecords);
+    elements.statusFilter.addEventListener("change", renderRecords);
+    elements.sort.addEventListener("change", renderRecords);
+
+    function render() {
+        renderStats();
+        renderRecords();
+    }
+
+    /* -----------------------------------------
+       EXPORT BACKUP
+    ----------------------------------------- */
+
+    document.getElementById("exportButton").addEventListener("click", () => {
+        const backup = {
+            application: "Siddharth Mishra Work Archive",
+            version: 1,
+            exportedAt: new Date().toISOString(),
+            records
+        };
+
+        const blob = new Blob(
+            [JSON.stringify(backup, null, 2)],
+            { type: "application/json" }
+        );
+
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+
+        link.href = url;
+        link.download = "siddharth-work-archive-backup.json";
+
+        document.body.append(link);
+        link.click();
+        link.remove();
+
+        URL.revokeObjectURL(url);
+
+        showToast("Backup exported successfully.");
+    });
+
+    /* -----------------------------------------
+       IMPORT BACKUP
+    ----------------------------------------- */
+
+    const importFile = document.getElementById("importFile");
+
+    document.getElementById("importButton").addEventListener("click", () => {
+        importFile.click();
+    });
+
+    importFile.addEventListener("change", async () => {
+        const file = importFile.files[0];
+
+        if (!file) return;
+
+        try {
+            const content = await file.text();
+            const backup = JSON.parse(content);
+
+            const imported = Array.isArray(backup)
+                ? backup
+                : backup.records;
+
+            if (!Array.isArray(imported)) {
+                throw new Error("Invalid backup format.");
+            }
+
+            const valid = imported.filter(item =>
+                item &&
+                typeof item === "object" &&
+                typeof item.title === "string" &&
+                Object.prototype.hasOwnProperty.call(categories, item.category) &&
+                ["Planned", "In Progress", "Completed", "On Hold"].includes(item.status)
+            );
+
+            if (valid.length !== imported.length) {
+                throw new Error("Backup contains invalid records.");
+            }
+
+            const confirmed = window.confirm(
+                "Import " + valid.length +
+                " records? This will replace your current records."
+            );
+
+            if (!confirmed) return;
+
+            const previous = records;
+
+            records = valid.map(item => ({
+                ...item,
+                id: makeId()
+            }));
+
+            if (!saveRecords()) {
+                records = previous;
+                return;
+            }
+
+            resetForm();
+            render();
+            showToast("Backup imported successfully.");
+
+        } catch (error) {
+            showToast("Import failed: " + error.message);
+        } finally {
+            importFile.value = "";
+        }
+    });
+
+    /* -----------------------------------------
+       CLEAR ALL
+    ----------------------------------------- */
+
+    document.getElementById("clearButton").addEventListener("click", () => {
+        if (records.length === 0) {
+            showToast("There are no records to clear.");
+            return;
+        }
+
+        const confirmed = window.confirm(
+            "Are you sure you want to delete ALL work records? Export a backup first if needed."
+        );
+
+        if (!confirmed) return;
+
+        const previous = records;
+        records = [];
+
+        if (!saveRecords()) {
+            records = previous;
+            return;
+        }
+
+        resetForm();
+        render();
+        showToast("All records cleared.");
+    });
+
+    /* -----------------------------------------
+       MOBILE NAVIGATION
+    ----------------------------------------- */
+
+    const menuButton = document.getElementById("mobileMenuButton");
+    const mainNav = document.getElementById("mainNav");
+
+    if (menuButton && mainNav) {
+        menuButton.addEventListener("click", () => {
+            const isOpen = mainNav.classList.toggle("active");
+
+            menuButton.classList.toggle("active", isOpen);
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        mainNav.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                mainNav.classList.remove("active");
+                menuButton.classList.remove("active");
+                menuButton.setAttribute("aria-expanded", "false");
+            });
+        });
+    }
+
+    /* -----------------------------------------
+       FOOTER AND INITIAL LOAD
+    ----------------------------------------- */
+
+    document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+
+    render();
+
+})();
+</script>
 
 </body>
-
 </html>
