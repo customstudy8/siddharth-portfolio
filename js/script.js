@@ -28,7 +28,7 @@ const state = {
         "IT Management",
         "Data Analytics",
         "Human Resource Management",
-        "Degital Marketing",
+        "Digital Marketing",
         "Developer",
         "Digital Builder",
         "Problem Solver",
